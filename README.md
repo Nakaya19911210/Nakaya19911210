@@ -14,3 +14,6 @@
 
 ## 使っているもの
 Next.js / v0 / Google AI Studio / Android
+
+## お問い合わせ
+[お問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLScgQFCfxTBWqbDPBJjnU5fwTHHaeT7ZcmvJv9eSnomcZer6Yw/viewform)
