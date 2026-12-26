@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rn (bamboo666)
 
-<!--
-**Nakaya19911210/Nakaya19911210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+高知でWebアプリ・サイトを作っています。野球とソフトボールをプレーし、変化球が好きです。
 
-Here are some ideas to get you started:
+## 主力作品
+- [野球変化球大全](https://v0-qv-teal.vercel.app) — 変化球を回転・軌道で分類する図鑑
+- [イグノーベル賞 日本人受賞研究アーカイブ](https://ignobel-archive.jp)
+- 高知を食らえ！ — 高知の食の図鑑
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## アプリ
+- 属性じゃんけん — 5大属性スキルで戦う心理戦じゃんけん（Google Play準備中）
+- 出世水槽 — 出世魚を合体させる物理演算パズル（同上）
+- PitchLab — スマホで投球を計測する実験アプリ
+
+## 使っているもの
+Next.js / v0 / Google AI Studio / Android
